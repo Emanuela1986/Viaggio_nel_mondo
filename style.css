@@ -1,0 +1,17 @@
+body {
+    background-color: lightblue; /* sfondo celeste */
+    font-family: Arial, sans-serif;
+    text-align: center; /* centra tutto il contenuto */
+}
+
+h1 {
+    color: purple; /* titolo in porpora */
+}
+
+h2 {
+    color: rgb(180, 120, 200); /* porpora più chiaro */
+}
+
+h3 {
+    color: rgb(200, 150, 220); /* ancora più chiaro */
+}
